@@ -438,7 +438,7 @@ pivoting through the user agent on endpoint C.
 This approach has some flaws:
 
   * false positives: an intranet server with a [=public address=] might not be
-    able to directy issue requests to another server on the same intranet with
+    able to directly issue requests to another server on the same intranet with
     a [=local address=].
   * false negatives: a client connected to two different
     [=IP address space/local=] networks, say a home network and a VPN, might
@@ -889,7 +889,7 @@ TODO: Also update the reference to Private Network Access in [[html#coep]].
 
 Given that {{WorkerGlobalScope}} already has a
 [=WorkerGlobalScope/policy container=] field populated using the [=create a
-policy container from a fetch response=] algorithm, the avove integrations
+policy container from a fetch response=] algorithm, the above integrations
 with Fetch and HTML apply just as well to worker contexts as to documents.
 
   <div class="example" id="example-worker-policy">
