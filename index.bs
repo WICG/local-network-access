@@ -1186,7 +1186,7 @@ whether a user has visited particular private websites in the past.
 Due to HTTP cache partitioning, a subresource can only be loaded from cache by
 malicious attackers who manage to replicate the [=network partition
 key=] of the cache entry. One way an attacker could
-achieve this is by manipulating DNS (see also [[#dns-rebinding]] in order to
+achieve this is by manipulating DNS (see also [[#dns-rebinding]]) in order to
 impersonate the top-level site that initially embedded the cached resource.
 
 The user agent navigates to http://router.example, which is served from
