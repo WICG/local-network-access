@@ -518,7 +518,7 @@ few situations:
 
   * When the hostname of the request target is an IP literal identified as [=IP
     address space/local=] in the <a
-    href="#non-public-ip-address-blocks">Non-public IP address blocks"
+    href="#non-public-ip-address-blocks">Non-public IP address blocks
     table</a> (e.g., an [[RFC1918]] IP literal)
   * When the hostname of the request is a .local domain (RFC 6762)
 
