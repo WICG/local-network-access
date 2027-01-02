@@ -815,7 +815,7 @@ appropriate](https://w3c.github.io/webappsec-mixed-content/level2.html#upgrade-a
 algorithm is amended to add the following condition as an exception from
 upgrading in step 1:
 
-  6. |request|’s[=request/target IP address space=] is [=IP address space/local=]
+  6. |request|’s [=request/target IP address space=] is [=IP address space/local=]
 
 ## Integration with WebSockets ## {#integration-with-websockets}
 
@@ -859,7 +859,7 @@ the [[HTML]] specification is patched as follows:
   3. An additional step is added to the [=create a policy container from a fetch response=]
      algorithm:
 
-     1. Set <var ignore>result</var>'s [=policy container/IP address space=] the result of running the [=determine the IP address space=] algorithm on <var ignore>response</var>'s [=response/IP address=].
+     1. Set <var ignore>result</var>'s [=policy container/IP address space=] to the result of running the [=determine the IP address space=] algorithm on <var ignore>response</var>'s [=response/IP address=].
 
 
 <div class="example" id="example-policy-container">
